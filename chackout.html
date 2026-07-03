@@ -19,7 +19,7 @@
             </ul>
         </nav>
         <input type="search" placeholder="Search"> <br> <br>
-        
+
         <button><mark><a href="/contact.html">Contact us </a></mark></button>
     </header> <hr>
     <br> <br>
@@ -31,53 +31,66 @@
     <p>Complete your order by filling in the details below.</p>
     <h3>🧑 Customer Information</h3>
     <form>
-
+        <label>Full Name </label><br>
         <input type="text" placeholder="Full Name" required >
         <br>
+        <label> Email </label><br>
         <input type="email" placeholder="Email" required >
         <br>
+        <label>Phone Number </label><br>
         <input type="number" placeholder="Phone Number" required >
         <br>
+        <label> Birthday </label><br>
         <input type="date" placeholder="Date of Birth " required >
         <br>
         <hr>
         <h3>📍 Delivery Address </h3>
+        <label> Country </label><br>
         <input type="text" placeholder="Country" required >
         <br>
+        <label>City</label><br>
         <input type="text" placeholder="City" required >
 
         <br>
+        <label>Adress </label><br>
         <input type="text" placeholder="Street Address" required >
         <br>
+        <label>Zip code </label><br>
         <input type="number" placeholder="Zip code" required >
         <br>
+        <label>Note</label><br>
         <input type="text" placeholder="Delivery Notes" required >
         <br>
 <br> <hr>
         <h3>🥤 Order Details</h3>
+        <label> Product Name</label><br>
         <input type="text" placeholder="Juice Name" required >
-        <h4>Size</h4>
-        <p><input type="checkbox" >
+       <label> Size </label><br>
+        <p><input type="radio" >
         100ml</p>
-        <p><input type="checkbox">
+        <p><input type="radio">
         1000ml</p>
 <br> <hr>
         <h3>Quantity</h3>
-        <p>delivery Date <input type="date" required >
-        </p>      
-        <p>Delivery Time
-         <input type="time"></p required > 
+        <label>Delivery date</label><br>
+        <input type="date" required > <br> 
+        <label>
+            Delivery Time
+        </label><br>
+         <input type="time" required > 
          <br> <hr>
          <h3>💳 Payment Method</h3>
-         <p>  <input type="checkbox" >
+
+         <p>  <input type="radio" name="payment"  >
     Cash on Delivery</p>
-         <p>  <input type="checkbox">
+         <p>  <input type="radio" name="payment" >
      Credit / Debit Card </p>
-         <p>  <input type="checkbox">
+         <p>  <input type="radio" name="payment" >
      Mobile Banking </p>
-         <p>  <input type="checkbox">
+         <p>  <input type="radio" name="payment" >
       Bank Transfer</p>
             <h3>📝 Additional Notes</h3>
+            <label>Message </label><br>
             <textarea placeholder="Message Box ( Optional ) "  ></textarea> <br> <hr>
             <h4>Agree to Terms </h4>
             <small><input type="checkbox" required > I agree to the <a href="/terms.html">Terms & Conditions</a> </small>   
